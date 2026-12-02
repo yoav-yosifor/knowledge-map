@@ -3,7 +3,7 @@ tags:
   - linear-algebra
   - concept
 ---
----
+œ---
 ## Core Idea
 
 A set of vectors is linearly dependent if some non-trivial linear combination of them gives the zero vector, and linearly independent otherwise.
